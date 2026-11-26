@@ -1,4 +1,71 @@
 /* ==========================================================================
+   @FONT-FACE — LIBRE BASKERVILLE (ARCHIVOS LOCALES DEL PROYECTO)
+   ========================================================================== */
+@font-face {
+  font-family: 'Libre Baskerville';
+  src: url('./fonts/Libre_Baskerville/static/LibreBaskerville-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Libre Baskerville';
+  src: url('./fonts/Libre_Baskerville/static/LibreBaskerville-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Libre Baskerville';
+  src: url('./fonts/Libre_Baskerville/static/LibreBaskerville-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Libre Baskerville';
+  src: url('./fonts/Libre_Baskerville/static/LibreBaskerville-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Libre Baskerville';
+  src: url('./fonts/Libre_Baskerville/static/LibreBaskerville-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Libre Baskerville';
+  src: url('./fonts/Libre_Baskerville/static/LibreBaskerville-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Libre Baskerville';
+  src: url('./fonts/Libre_Baskerville/static/LibreBaskerville-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Libre Baskerville';
+  src: url('./fonts/Libre_Baskerville/static/LibreBaskerville-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ==========================================================================
    MARCA PERSONAL — FÁTIMA QUEVEDO | FATIMA.RRHH
    Estética Editorial Girly, Cálida, Amigable y Cercana (Moodboard Oficial)
    ========================================================================== */
@@ -16,8 +83,8 @@
   --burgundy-muted: #6E4752;       /* Borravino suave para textos secundarios */
   --burgundy-light: #9E7B85;       /* Tono suave para precios tachados */
 
-  /* Tipografías del Moodboard */
-  --font-serif: 'Playfair Display', Georgia, serif;
+  /* Tipografías del Moodboard: Libre Baskerville (@font-face local) + DM Sans */
+  --font-serif: 'Libre Baskerville', Georgia, serif;
   --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
 
   /* Bordes redondeados y sombras suaves */
@@ -111,12 +178,13 @@ h1, h2, h3 {
 
 .editorial-masthead {
   font-family: var(--font-serif);
-  font-size: 0.9rem;
-  font-weight: 600;
-  letter-spacing: 0.24em;
+  font-size: clamp(1.75rem, 4.2vw, 2.5rem);
+  font-weight: 400;
+  letter-spacing: 0.06em;
   color: var(--burgundy-dark);
   text-transform: uppercase;
-  margin-bottom: 0.15rem;
+  line-height: 1.1;
+  margin-bottom: 0.2rem;
 }
 
 .brand-header {
@@ -138,7 +206,7 @@ h1, h2, h3 {
   color: var(--burgundy-dark);
   font-family: var(--font-serif);
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 0.95rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -176,17 +244,18 @@ h1, h2, h3 {
 
 .hero-title {
   font-family: var(--font-serif);
-  font-size: clamp(2.25rem, 5.5vw, 3.35rem);
-  font-weight: 600;
+  font-size: clamp(2.1rem, 5vw, 3.1rem);
+  font-weight: 700;
   color: var(--burgundy-dark);
-  line-height: 1.12;
+  line-height: 1.18;
   letter-spacing: -0.015em;
   margin-top: 0.25rem;
 }
 
 .hero-title em {
+  font-family: var(--font-serif);
   font-style: italic;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--terracotta-rose);
 }
 
@@ -300,10 +369,10 @@ h1, h2, h3 {
 
 .plan-title {
   font-family: var(--font-serif);
-  font-size: 1.6rem;
-  font-weight: 600;
+  font-size: 1.5rem;
+  font-weight: 700;
   color: var(--burgundy-dark);
-  line-height: 1.2;
+  line-height: 1.25;
   margin-top: 0.15rem;
 }
 
@@ -324,7 +393,7 @@ h1, h2, h3 {
 
 .price-main {
   font-family: var(--font-serif);
-  font-size: 1.75rem;
+  font-size: 1.65rem;
   font-weight: 700;
   color: var(--burgundy-dark);
   line-height: 1.2;
@@ -516,8 +585,8 @@ h1, h2, h3 {
 
 .emigrar-title {
   font-family: var(--font-serif);
-  font-size: 1.6rem;
-  font-weight: 600;
+  font-size: 1.5rem;
+  font-weight: 700;
   color: var(--burgundy-dark);
 }
 
@@ -549,13 +618,15 @@ h1, h2, h3 {
 
 .final-title {
   font-family: var(--font-serif);
-  font-size: 1.95rem;
-  font-weight: 600;
+  font-size: 1.85rem;
+  font-weight: 700;
   color: var(--burgundy-dark);
 }
 
 .final-title em {
+  font-family: var(--font-serif);
   font-style: italic;
+  font-weight: 400;
   color: var(--terracotta-rose);
 }
 

@@ -23,7 +23,7 @@
 - **Acento Principal (Botones y Destacados — Terracota Rosado):** `#C86D6D`
 - **Acento Secundario (Etiquetas y Resaltados — Amarillo Manteca Pastel):** `#F9E79F`
 - **Detalle Rosa Empolvado (Bordes, fondos suaves y pills):** `#F4C2C2`
-- **Tipografías:** **Playfair Display** (serif editorial elegante para títulos grandes y acentos en cursiva) + **DM Sans** (textos limpios, modernos y amigables).
+- **Tipografías:** **Libre Baskerville** (configurada localmente mediante `@font-face` desde `./fonts/Libre_Baskerville/` como serif editorial principal para títulos grandes, cabecera `FATIMA.RRHH` y acentos en cursiva) + **DM Sans** (textos limpios, modernos y amigables).
 
 ---
 
