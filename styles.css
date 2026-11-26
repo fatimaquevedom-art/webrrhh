@@ -247,7 +247,7 @@ h1, h2, h3 {
   font-size: clamp(2.1rem, 5vw, 3.1rem);
   font-weight: 700;
   color: var(--burgundy-dark);
-  line-height: 1.18;
+  line-height: 1.32;
   letter-spacing: -0.015em;
   margin-top: 0.25rem;
 }
@@ -257,6 +257,98 @@ h1, h2, h3 {
   font-style: italic;
   font-weight: 400;
   color: var(--terracotta-rose);
+  position: relative;
+  z-index: 1;
+}
+
+/* Óvalo editorial dibujado a mano (#C86D6D) */
+.editorial-oval-wrap {
+  position: relative;
+  display: inline-block;
+  padding: 0.05em 0.22em;
+  margin: 0 0.04em;
+  z-index: 1;
+}
+
+.svg-hand-oval {
+  position: absolute;
+  left: -6%;
+  top: -12%;
+  width: 112%;
+  height: 124%;
+  pointer-events: none;
+  z-index: -1;
+  transform: rotate(-1.5deg);
+}
+
+/* Subrayado tipo pincelada / resaltador en amarillo manteca (#F9E79F) */
+.editorial-brush-wrap {
+  position: relative;
+  display: inline-block;
+  padding: 0 0.12em;
+  z-index: 1;
+}
+
+.svg-butter-brush {
+  position: absolute;
+  left: -2%;
+  bottom: 2%;
+  width: 104%;
+  height: 38%;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.92;
+}
+
+/* Estrellitas Sparkle Minimalistas (4 puntas en #F9E79F y #C86D6D) */
+.sparkle-svg {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+  animation: sparkleFloat 4.5s ease-in-out infinite;
+}
+
+.sparkle-card-1 {
+  top: 18px;
+  right: 20px;
+  animation-delay: 0.2s;
+}
+
+.sparkle-card-featured {
+  top: 18px;
+  right: 20px;
+  animation-delay: 1.1s;
+}
+
+.sparkle-card-3 {
+  top: 18px;
+  right: 20px;
+  animation-delay: 2s;
+}
+
+.emigrar-banner {
+  position: relative;
+}
+
+.sparkle-banner-main {
+  top: -11px;
+  right: 28px;
+  animation-delay: 0.6s;
+}
+
+.sparkle-banner-mini {
+  top: 10px;
+  right: 12px;
+  animation-delay: 1.7s;
+}
+
+@keyframes sparkleFloat {
+  0%, 100% {
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.07) rotate(6deg);
+  }
 }
 
 .hero-subtitle {
