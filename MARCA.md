@@ -1,7 +1,7 @@
 # CONTEXTO DE MARCA PERSONAL — FÁTIMA QUEVEDO (RRHH & EMPLEABILIDAD)
 
 ## 1. ESTÉTICA Y TONO DE VOZ (MUY IMPORTANTE)
-- **Sensación visual:** Amena, amigable, luminosa, cálida y humana. Cero rigidez corporativa. Usar bordes bien redondeados (`rounded-2xl` / `rounded-3xl`), sombras suaves, tarjetas limpias con mucho aire visual y botones tipo píldora (`rounded-full`).
+- **Sensación visual:** Editorial girly, amena, amigable, luminosa, cálida y cercana (inspirada en el moodboard oficial `FATIMA.RRHH`). Cero rigidez corporativa. Usar bordes bien redondeados (`rounded-2xl` / `rounded-3xl`), sombras suaves, tarjetas limpias con mucho aire visual y botones tipo píldora (`rounded-full`).
 - **Tono de voz:** Cercano, directo, relajado y empático. Como hablar con una amiga que trabaja en RRHH y te tira la posta sin vueltas.
 - **Nombre de Marca:** Fátima Quevedo | RRHH & Carrera (Lic. en Recursos Humanos) — Instagram `@fatima.rrhh`.
 
@@ -15,14 +15,15 @@
 
 ---
 
-## 2. PALETA DE COLORES Y TIPOGRAFÍA
-- **Fondo Principal:** Blanco Crema cálido `#FAF9F6`
-- **Tarjetas / Bloques:** Blanco Puro `#FFFFFF` con bordes suaves `#EAE5DC`
-- **Texto Principal:** Azul Marino cálido / Petróleo oscuro `#1E293B`
-- **Texto Secundario:** Gris cálido `#57534E`
-- **Acento Principal (Botones y destacado):** Terracota / Coral suave `#E07A5F`
-- **Acento Secundario (Etiquetas / Comunidad):** Verde Salvia suave `#3D7A68`
-- **Tipografías:** **Plus Jakarta Sans** (títulos redondeados y modernos) + **DM Sans** (textos limpios y amigables).
+## 2. PALETA DE COLORES Y TIPOGRAFÍA (MOODBOARD EDITORIAL GIRLY)
+- **Fondo Principal (Crema Papel):** `#FAF7F2`
+- **Tarjetas / Bloques:** Blanco Puro `#FFFFFF` con bordes y detalles en **Rosa Empolvado (Peach Souflé)** `#F4C2C2`
+- **Texto Principal (Borravino Oscuro / Burgundy):** `#3B1822`
+- **Texto Secundario:** Borravino suave / Marrón cálido `#6E4752`
+- **Acento Principal (Botones y Destacados — Terracota Rosado):** `#C86D6D`
+- **Acento Secundario (Etiquetas y Resaltados — Amarillo Manteca Pastel):** `#F9E79F`
+- **Detalle Rosa Empolvado (Bordes, fondos suaves y pills):** `#F4C2C2`
+- **Tipografías:** **Playfair Display** (serif editorial elegante para títulos grandes y acentos en cursiva) + **DM Sans** (textos limpios, modernos y amigables).
 
 ---
 
